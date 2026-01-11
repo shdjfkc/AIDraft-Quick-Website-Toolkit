@@ -6,18 +6,18 @@
 
 <img width="1912" height="994" alt="image" src="https://github.com/user-attachments/assets/9dae63d1-2a01-4835-8138-3ad9042fc928" />
 
-### 4 大核心能力
 
-1）智能代码生成：用户输入需求描述，AI 自动分析并选择合适的生成策略，通过工具调用生成代码文件，采用流式输出让用户实时看到 AI 的执行过程。
+
+智能代码生成：用户输入需求描述，AI 自动分析并选择合适的生成策略，通过工具调用生成代码文件，采用流式输出让用户实时看到 AI 的执行过程。
 
 <img width="1912" height="994" alt="image" src="https://github.com/user-attachments/assets/c367f8d4-eec9-488c-b593-25069d6d6ce1" />
 
 
-2）可视化编辑：生成的应用将实时展示，可以进入编辑模式，自由选择网页元素并且和 AI 对话来快速修改页面，直到满意为止。
+可视化编辑：生成的应用将实时展示，可以进入编辑模式，自由选择网页元素并且和 AI 对话来快速修改页面，直到满意为止。
 <img width="1912" height="994" alt="image" src="https://github.com/user-attachments/assets/b2c896b8-77bc-4cdf-8c17-8e8043c1ec87" />
 
 
-3）一键部署分享：可以将生成的应用一键部署到云端并自动截取封面图，获得可访问的地址进行分享，同时支持完整项目源码下载。
+一键部署分享：可以将生成的应用一键部署到云端并自动截取封面图，获得可访问的地址进行分享，同时支持完整项目源码下载。
 
 <img width="1912" height="994" alt="image" src="https://github.com/user-attachments/assets/05c83599-2c62-465d-ac20-b3327e5f06a1" />
 
